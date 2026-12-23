@@ -10,14 +10,20 @@
 		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css" integrity="sha512-FdAV4hphiNQnSV3CopyZQ5GY8ZNiwmI0pGo8meKtmmKjtiro8TNuRB6tqanbQo+tMGRcYxYJkBT5lQTe/3oTlQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
 	</head>
 	<body>
-		<header>
-			<div>
-				<i class="ri-arrow-left-s-line"></i>
+	
+		<div class="top-banner">
+			<i class="ri-arrow-left-s-line"></i>
+
+			<span>
 				Welcome to the <b>Official Tissot India Website</b> !!
-				<i class="ri-arrow-right-s-line"></i>
-			</div>
+			</span>
+
+			<i class="ri-arrow-right-s-line"></i>
+		</div>
+		
+		<header>
 			
-			<img src="Videos\Screenshot 2026-12-23 111718-Photoroom.png">
+			<img src="Files\Screenshot 2026-12-23 111718-Photoroom.png" title="Tissot Home">
 
 			<nav>
 				<a href="https://www.tissotwatches.com/en-in/men.html">Men</a>
@@ -29,17 +35,25 @@
 				<a href="https://www.tissotwatches.com/en-in/service-prices">Customer Servic</a>
 			</nav>
 			
-			<i class="ri-search-line"></i>
-			<i class="ri-map-pin-line"></i>
-			<div class="t"> T </div>
-			<i class="ri-shopping-bag-3-line"></i>
-			
-		<header>
+			<div class="header-icons">
+				<i class="ri-search-line" title="Search"></i>
+				<i class="ri-map-pin-line" title="Find stores"></i>
+				<div class="t" title="Account Pannel">
+					<button popovertargetaction="toggle" popovertarget="pannel">T</button> 
+				</div>
+				<i class="ri-shopping-bag-3-line" title="My Cart"></i>
+			</div>
+		</header>
 		
 		<main>
 			<video loop autoplay muted>
-				<source src="Videos\WEB-GIFTING-2026-OtherVideo_Slipstream-16x9.mp4">
+				<source src="Files\WEB-GIFTING-2026-OtherVideo_Slipstream-16x9.mp4">
 			</video>
 		</main>
+		
+		<div popover id="pannel" >
+			<i class="ri-close-line"></i>
+			Log in or create an account
+		</div>
 	</body>
 </html>

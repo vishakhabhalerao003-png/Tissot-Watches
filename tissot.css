@@ -1,57 +1,111 @@
 * {
-	box-sizing:border-box;
+    box-sizing: border-box;
 }
 
 body {
-	margin:0%;
-	padding:0;
+    margin: 0;
+    padding: 0;
 }
 
 a {
-	text-decoration:none;
-	color:white;
+    text-decoration: none;
+    color: white;
 }
 
-header div {
-	background-color:black;
-	color:white;
-	text-align:center;
-	padding:8px;
+.top-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 3%;
+    background-color: black;
+    color: white;
 }
 
-header div i:first-child {
-	color:grey;
-	font-size:18px;
+.top-banner i {
+    font-size: 18px;
 }
 
-header div i:last-child {
-	color:white;
-	font-size:18px;
+.top-banner i:first-child {
+	color:grey
+}
+
+.top-banner i:last-child {
+	color:white
+}
+
+header {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    display: flex;
+    padding: 0 2%;
 }
 
 header img {
-	width:22%;
-	margin:1%;
+    width: 23%;
+	height:12%;
+	margin:1%
 }
 
 nav {
-	background-color:red;
-	margin-left:15%;
+    display: flex;
+    align-items: center;
+    margin: 1% 2%;
 }
 
-header > i {
-	color:white;
+nav a:hover,
+.header-icons i:hover ,
+.t button:hover {
+	color:grey
+}
+
+nav a {
+	color: white;
+	font-size: 16px;
+    margin: 0% 2%;
+    white-space: nowrap;
+}
+
+.header-icons {
+    display: flex;
+    align-items: center;
+    width: 14%;
+    background-color: transparent;
+    padding: 0;
+    margin-left: 30%;
+}
+
+.header-icons i {
+    font-size: 22px;
+    color: white;
+	margin:0% 5%
 }
 
 .t {
-	border:1px solid white; 
-	border-radius:50px; 
-	background-color:transparent; 
+    border: 1px solid white;
+    border-radius: 50%;
+    background-color: transparent;
+    color: white;
+    width: 27px;
+	margin:0% 5%
+}
+
+.t button {
+	background-color:transparent;
+	border:none;
 	color:white;
-	width:35px;
-	padding:1px 0px
 }
 
 video {
-	width:100%;
+    width: 100%;
+    display: block;
+}
+
+#pannel {
+	background-color:white;
+	right:0%;
+	width:43%;
+	border:none;
 }
