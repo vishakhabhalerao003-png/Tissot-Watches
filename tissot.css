@@ -16,9 +16,13 @@ a {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 10px 3%;
+    padding:2px 3%;
     background-color: black;
     color: white;
+}
+
+.top-banner span {
+	color:white
 }
 
 .top-banner i {
@@ -119,7 +123,6 @@ nav a {
 
 video {
     width: 100%;
-    display: block;
 	position:relative;
 }
 
@@ -202,6 +205,12 @@ video {
 	margin-bottom:2%
 }
 
+.login-btn:hover {
+	background-color:white;
+	border:1px solid black;
+	color:black
+} 
+
 .login-form a {
     color: black;
     text-decoration: underline;
@@ -231,4 +240,132 @@ video {
 
 .country img {
     width: 20px;
+}
+
+.sec1 {
+	display:flex;
+	gap:1%;
+	width:100%;
+	margin:6% 0%;
+}
+
+.sec1 div {
+	width:22%;
+	background-color:#f7f7f7;
+	margin:auto;
+	border:1px solid #f7f7f7
+}
+
+.sec1 div img {
+	width:300px;
+	position:relative;
+	
+}
+
+.sec1 div h3, p , span {
+	margin:1% 2%;
+	color:black
+}
+
+.sec1 div p , span {
+	font-size:13px
+}
+
+.sec1 div img:hover {
+	width:303px
+}
+
+.sec1 div i {
+	font-size:18px;
+	color:black;
+	margin-left:92%;
+	display:none;
+}
+
+.sec1 div img:hover + .sec1 div i {
+	display:block
+}
+
+.sec2 {
+	display:flex;
+	margin:1%
+}
+
+.sec2 div img {
+	width:648px;
+	position:relative;
+}
+
+.image-text {
+    position: absolute;
+    top: 1838px;
+    left:3%;
+    color: white;
+    background-color: transparent;
+    text-align: left;
+    padding: 0;
+}
+
+.image-text2 {
+    position: absolute;
+    top: 1838px;
+    left:52%;
+    color: white;
+    background-color: transparent;
+    text-align: left;
+    padding: 0;
+}
+
+.image-text h2 {
+    margin-bottom: 15px;
+	color:black
+}
+
+.image-text a {
+    font-size: 16px;
+    text-decoration: underline;
+	color:black
+}
+
+.image-text2 h2 {
+    margin-bottom: 15px;
+}
+
+.image-text2 a {
+    font-size: 16px;
+    text-decoration: underline;
+}
+
+.sec3 div:first-child {
+	position:relative;
+}
+
+.sec3 div:last-child img {
+	position:absolute;
+}
+
+.sec3 div img {
+	width:300px;
+	position:relative;
+	
+}
+
+.sec3 div h3, p , span {
+	margin:1% 2%;
+	color:black
+}
+
+.sec3 div p , span {
+	font-size:13px
+}
+
+.sec3 div img:hover {
+	width:303px
+}
+
+.sec3 div i {
+	font-size:18px;
+	color:black;
+	margin-left:92%;
+	display:none;
 }
