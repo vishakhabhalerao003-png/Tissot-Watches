@@ -1,0 +1,57 @@
+* {
+	box-sizing:border-box;
+}
+
+body {
+	margin:0%;
+	padding:0;
+}
+
+a {
+	text-decoration:none;
+	color:white;
+}
+
+header div {
+	background-color:black;
+	color:white;
+	text-align:center;
+	padding:8px;
+}
+
+header div i:first-child {
+	color:grey;
+	font-size:18px;
+}
+
+header div i:last-child {
+	color:white;
+	font-size:18px;
+}
+
+header img {
+	width:22%;
+	margin:1%;
+}
+
+nav {
+	background-color:red;
+	margin-left:15%;
+}
+
+header > i {
+	color:white;
+}
+
+.t {
+	border:1px solid white; 
+	border-radius:50px; 
+	background-color:transparent; 
+	color:white;
+	width:35px;
+	padding:1px 0px
+}
+
+video {
+	width:100%;
+}
