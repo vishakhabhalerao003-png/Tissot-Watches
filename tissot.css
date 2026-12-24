@@ -252,7 +252,6 @@ video {
 .sec1 div {
     background-color: #f7f7f7;
     position: relative;
-    border: 1px solid #f7f7f7;
 }
 
 .sec1 div a {
@@ -269,7 +268,7 @@ video {
 }
 
 .sec1 div img:hover {
-	width:89%
+	padding:1%;
 }
 
 .sec1 div h3 {
