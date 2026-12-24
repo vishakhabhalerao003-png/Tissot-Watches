@@ -250,8 +250,6 @@ video {
 }
 
 .sec1 div {
-    flex: 1;
-    min-width: 0;
     background-color: #f7f7f7;
     position: relative;
     border: 1px solid #f7f7f7;
@@ -265,10 +263,13 @@ video {
 }
 
 .sec1 div img {
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: contain;
+    width: 88%;
     display: block;
+	margin:auto;
+}
+
+.sec1 div img:hover {
+	width:89%
 }
 
 .sec1 div h3 {
@@ -304,11 +305,13 @@ video {
 .sec1 div small {
     display: none;
     color: grey;
-    margin: 2% 2% 0;
+	margin-top:86%;
+	position:absolute;
 }
 
 .sec1 div:hover small {
     display: block;
+	margin-left:2%
 }
 
 .sec2 {
@@ -626,7 +629,6 @@ video {
 .tour-info p {
     color: white;
     font-size: 16px;
-    line-height: 1.5;
 }
 
 .newsletter {
@@ -669,7 +671,6 @@ footer {
 
 .footer-columns h3 {
     font-size: 16px;
-    font-weight: normal;
     margin-bottom: 42px;
     color: white;
 }
